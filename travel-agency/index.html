@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimog Adventures | Explore the World</title>
+    <!-- Google Font CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for social icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="font-sans">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="fas fa-plane px-2"></i>Minimog Adventures</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tours">Tours</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero d-flex align-items-center justify-content-center text-center text-white">
+        <div class="container">
+            <div class="px-4">
+                <h1 class="fs-1 fs-md-6 fw-bold mb-4">Discover Your Next Adventure</h1>
+                <p class="mb-8 fs-6">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Soluta quasi sint
+                    mollitia.
+                </p>
+                <button class="btn btn-1 px-4">Book Now</button>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations">
+        <div class="container">
+            <h2 class="text-center section-title">Popular Destinations</h2>
+
+            <div class="row">
+                <div class="col-md-6 col-lg-4 mb-3">
+                    <!-- Destination 1 -->
+                    <div class="card card-destination">
+                        <img src="https://images.unsplash.com/photo-1518391846015-55a9cc003b25?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                            alt="Kyoto, Japan" class="w-100">
+                        <div class="p-3">
+                            <h3>Kyoto, Japan</h3>
+                            <p class="mb-4">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Soluta quasi sint
+                                mollitia.</p>
+                            <button class="btn-link">
+                                Learn More <i class="fas fa-arrow-right ml-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-3">
+                    <!-- Destination 2 -->
+                    <div class="card card-destination">
+                        <img src="https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                            alt="Sydney, Australia" class="w-100">
+                        <div class="p-3">
+                            <h3>Sydney, Australia</h3>
+                            <p class="mb-4">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Soluta quasi sint
+                                mollitia.</p>
+                            <button class="btn-link">
+                                Learn More <i class="fas fa-arrow-right ml-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-3">
+                    <!-- Destination 3 -->
+                    <div class="card card-destination">
+                        <img src="https://images.unsplash.com/photo-1538964173425-93884d739596?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1635&q=80"
+                            alt="Bali, Indonesia" class="w-100">
+                        <div class="p-3">
+                            <h3>Bali, Indonesia</h3>
+                            <p class="mb-4">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Soluta quasi sint
+                                mollitia.</p>
+                            <button class="btn-link">
+                                Learn More <i class="fas fa-arrow-right ml-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <button class="btn btn-2 px-4">View All Destinations</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tours Section -->
+    <section id="tours" class="">
+        <div class="container">
+            <h2 class="section-title text-center">Featured Tours</h2>
+
+            <div class="accordion accordion-flush" id="accordionFlushExample">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="flush-headingOne">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                            European Explorer
+                        </button>
+                    </h2>
+                    <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne"
+                        data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body">
+                            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eveniet doloremque hic expedita
+                            ullam perferendis molestias. Nesciunt commodi sequi sint maxime? Velit aut temporibus
+                            suscipit deleniti mollitia nulla sunt vel voluptatum!
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold">From $3,299</span>
+                                <a class="fw-bold" href="#">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="flush-headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                            Asian Adventure
+                        </button>
+                    </h2>
+                    <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo"
+                        data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body">
+                            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eveniet doloremque hic expedita
+                            ullam perferendis molestias. Nesciunt commodi sequi sint maxime? Velit aut temporibus
+                            suscipit deleniti mollitia nulla sunt vel voluptatum!
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold">From $4,399</span>
+                                <a class="fw-bold" href="#">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="flush-headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#flush-collapseThree" aria-expanded="false"
+                            aria-controls="flush-collapseThree">
+                            African Safari
+                        </button>
+                    </h2>
+                    <div id="flush-collapseThree" class="accordion-collapse collapse"
+                        aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body">
+                            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eveniet doloremque hic expedita
+                            ullam perferendis molestias. Nesciunt commodi sequi sint maxime? Velit aut temporibus
+                            suscipit deleniti mollitia nulla sunt vel voluptatum!
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-bold">From $2,499</span>
+                                <a class="fw-bold" href="#">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title text-center">Contact Us</h2>
+
+            <div class="inner">
+                <div class="row">
+                    <div class="col-12 col-md-6 p-4 left">
+                        <h3 class="text-2xl font-bold mb-4">Get in Touch</h3>
+                        <p class="mb-4">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsum adipisci, neque
+                            nobis nihil dolor quasi dolorum laborum suscipit quaerat placeat incidunt voluptas</p>
+
+                        <div class="mb-4 d-flex align-items-center">
+                            <i class="fas fa-map-marker-alt mr-4 text-xl"></i>
+                            <p>123 Travel Street, Adventure City, AC 12345</p>
+                        </div>
+                        <div class="mb-4 d-flex align-items-center">
+                            <i class="fas fa-phone mr-4 text-xl"></i>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="fas fa-envelope mr-4 text-xl"></i>
+                            <p>info@Minimogadventures.com</p>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 p-4 right">
+                        <form>
+                            <div class="mb-4">
+                                <label for="name" class="mb-1">Name</label>
+                                <input type="text" id="name" class="form-control">
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="email" class="mb-1">Email</label>
+                                <input type="email" id="email" class="form-control">
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="destination" class="mb-1">Destination of
+                                    Interest</label>
+                                <select id="destination" class="form-control">
+                                    <option value="">Select a destination</option>
+                                    <option value="bali">Bali, Indonesia</option>
+                                    <option value="santorini">Santorini, Greece</option>
+                                    <option value="kyoto">Kyoto, Japan</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-6">
+                                <label for="message" class="mb-1">Message</label>
+                                <textarea id="message" rows="4" class="w-100 mb-4  form-control"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-1 w-100 ">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-sm-6 col-lg-3 mb-3">
+                    <div class="brand">
+                        <i class="fas fa-plane"></i>
+                        <span class="">Minimog Adventures</span>
+                    </div>
+                    <p>Ipsum adipisci, neque nobis nihil dolor quasi dolorum Ipsum adipisci, neque nobis suscipit quasi
+                        dolorum laborum
+                        suscipit</p>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3 mb-3">
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Home</a></li>
+                        <li><a href="#destinations" class="text-gray-400 hover:text-white">Destinations</a></li>
+                        <li><a href="#tours" class="text-gray-400 hover:text-white">Tours</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3 mb-3">
+                    <h3 class="text-lg font-semibold mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">FAQs</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Booking Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3 mb-3">
+                    <h3 class="text-lg font-semibold mb-4">Follow Us</h3>
+                    <div class="d-flex gap-4 fs-4">
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="copyright mt-4 pt-4">
+                <p>&copy; 2023 Minimog Adventures. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

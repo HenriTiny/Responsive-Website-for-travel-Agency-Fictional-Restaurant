@@ -1,0 +1,176 @@
+/*
+*
+*
+**/
+
+/*General*/
+  :root{
+    --color-primary: #2563eb;
+    --color-secondary: #1d4ed8;
+  }
+  body{
+    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+  }
+  a{
+    text-decoration: none;
+  }
+  .btn{
+    border-radius: 50px;
+    font-weight: 500;
+  }
+  .btn-1{
+    background-color: var(--color-primary);
+    color: #fff;
+  }
+  .btn-1:hover{
+    background-color: var(--color-secondary);
+    color: #fff;
+  }
+  .btn-2{
+    color: var(--color-primary);
+    background-color: #fff;
+    border: 2px solid;
+  }
+  .btn-2:hover{
+    color: #fff;
+    background-color: var(--color-primary);
+  }
+  .btn-link{
+    border: none;
+    padding: 0;
+    color: var(--color-primary);
+    background-color: transparent;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  section{
+    padding: 70px 0;
+  }
+  .section-title{
+    font-weight: 700;
+    margin-bottom: 50px;
+  }
+/*Nav*/
+
+  .navbar{
+    position: sticky;
+    top: 0;
+    background: #fff;
+    z-index: 10;
+  }
+  .navbar-brand{
+    color: var(--color-primary);
+  }
+
+/*hero*/
+  .hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1506929562872-bb421503ef21?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+  }
+
+/*destinations*/
+  #destinations{
+    background-color: #f9fafb;
+  }
+  .card-destination {
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+  }
+  .card-destination:hover {
+    transform: translateY(-10px);
+  }
+  .card-destination img{
+    height: 256px;
+    object-fit: cover;
+  }
+  .card-destination button{
+    color: var(--color-primary);
+  }
+
+  /*Tours*/
+  .accordion {
+    max-width: 600px;
+    margin: auto;
+  }
+  .accordion-body {
+	  font-weight: 300;
+  }
+  .accordion-body .d-flex {
+	  padding-top: 15px;
+  }
+   .accordion-body a {
+	  text-decoration: none;
+  }
+  .accordion .fw-bold{
+    color: var(--color-primary);
+  }
+
+
+/*Contact*/
+  #contact{
+    background-color: #f9fafb;
+  }
+  #contact .inner{
+    max-width: 900px;
+    margin: auto;
+    box-shadow: 12px 0px 10px #00000050;
+  }
+  #contact .left{
+    background-color: var(--color-primary);
+    color: #fff;
+    border-radius: 8px 0 0 8px;
+  }
+  #contact .left p{
+    margin-bottom: 0;
+  }
+  #contact .right{
+    background-color: #fff;
+    border-radius: 0 8px 8px 0;
+  }
+  #contact form label{
+    display: block;
+  }
+
+  /*Footer*/
+    footer{
+      background-color: #1f2937;
+      color: #fff9;
+      padding: 50px 0 20px;
+    }
+    footer .brand{
+      font-size: 1.25rem;
+      font-weight: 500;
+      color: #fff;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    footer .brand i{
+      color: var(--color-primary);
+    }
+    footer h3{
+      font-size: 1.25rem;
+      color: #fff;
+    }
+    footer ul{
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    footer a{
+      color: #fff9;
+    }
+    footer .copyright{
+      text-align: center;
+      border-top: 1px solid #394554;
+    }
+
+@media (max-width: 768px) {
+  #contact .right, #contact .left{
+    border-radius: 0 0;
+  }
+}
